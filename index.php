@@ -2,7 +2,7 @@
 session_start();
 include 'db.php';
 
-
+// Search query
 $search = "";
 if (isset($_GET['search'])) {
     $search = mysqli_real_escape_string($conn, $_GET['search']);
@@ -34,10 +34,7 @@ $result = mysqli_query($conn, $sql);
 <html>
 <head>
     <title>Blog Home</title>
-
     <link rel="stylesheet" href="style.css">
-        <title>My Blog</title>
-
 </head>
 <body>
 <h1>Welcome to Blog</h1>
