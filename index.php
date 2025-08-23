@@ -1,14 +1,8 @@
 <?php
 session_start();
 include 'db.php';
-?>
-<form method="get" action="index.php" style="margin-bottom:15px;">
-    <input type="text" name="search" placeholder="Search posts..." 
-           value="<?php echo isset($_GET['search']) ? $_GET['search'] : ''; ?>">
-    <button type="submit">Search</button>
-</form>
 
-// Search query
+
 $search = "";
 if (isset($_GET['search'])) {
     $search = mysqli_real_escape_string($conn, $_GET['search']);
